@@ -1,0 +1,26 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    flex-direction:column;
+    gap:20px;
+    font-family:Arial, sans-serif;
+    background-color:#f4f4f4;
+}
+
+#timer{
+    font-size:80px;
+}
+
+button{
+    padding:10px 20px;
+    font-size:20px;
+    cursor:pointer;
+}
